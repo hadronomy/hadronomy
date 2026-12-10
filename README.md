@@ -26,19 +26,6 @@ When not communing with my IDE 🧑💻 (though let's be real - it's more of a c
 🎮 Trying one of those steam games I bought and never actualy played  
 📜 Writing stories where the final boss is a memory leak
 
-### 🌐 Open Source Journey
-
-###
-
-<a href="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats?user_id=17086478" target="_blank" style="display: block" align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=17086478&image_size=auto&color_scheme=dark" width="771" height="auto">
-    <img alt="Dashboard stats of @hadronomy" src="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=17086478&image_size=auto&color_scheme=light" width="771" height="auto">
-  </picture>
-</a>
-
-###
-
 ### 🐍 Contribution Choreography
 
 <img src="https://raw.githubusercontent.com/hadronomy/hadronomy/output/snake.svg" alt="Snake animation" />
